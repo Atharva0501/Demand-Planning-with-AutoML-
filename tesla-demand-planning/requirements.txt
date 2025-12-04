@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+statsmodels
+scikit-learn
+flaml
+gTTS
